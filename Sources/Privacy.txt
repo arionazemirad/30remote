@@ -1,0 +1,13 @@
+30Remote plays direct HTTPS media links and supports existing 30nama subscribers. It has no developer-operated account server, ads or analytics.
+
+Open URL sends media requests directly to the host you choose and any hosts used by the stream. These hosts receive your IP address. Direct links are excluded from library history and SubSource searches. For network streams, enter a subtitle search title manually.
+
+When you choose Sign in, you approve access on 30nama’s website. 30Remote stores the session token in this device’s Keychain. It does not ask for your password. Sign out removes the local token. It does not delete your 30nama account.
+
+Search terms, title requests and playback requests go to 30nama’s service and its media providers. They receive network information such as your IP address. Requests for account features include your session token at the 30nama API. Posters and media are fetched directly from their hosting providers.
+
+If you enable SubSource, subtitle searches send the title, season and language to SubSource. The app filters episodes locally. SubSource receives your IP address and requests for the translations you select. Your login token and video link are excluded. You can switch off future searches in Help & Privacy.
+
+Saved titles, resume positions, recent results and preferences are local to this TV and may be visible to others using it. Clear library removes saved titles, history and recent results. Signing out alone leaves them on the TV. To remove both, use both controls.
+
+External services apply their own privacy and retention practices. Contact the relevant service for requests about its records. For app support, use the App Support link on the App Store product page.

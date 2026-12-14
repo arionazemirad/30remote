@@ -1,0 +1,17 @@
+{
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "layers" : [
+    {
+      "filename" : "Mark.imagestacklayer"
+    },
+    {
+      "filename" : "Glow.imagestacklayer"
+    },
+    {
+      "filename" : "Base.imagestacklayer"
+    }
+  ]
+}
